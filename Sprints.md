@@ -26,7 +26,8 @@
 | 27/11/2025–03/12/2025 | #9 - (1) Criação da página do admin      | Concluída                                                            | Todas as tarefas foram finalizadas na sprint atual             |
 | 27/11/2025–03/12/2025 | #33 - (1) Adicionar vídeo obrigatório para possibilitar reserva de assentos     | Concluída                                                            | Todas as tarefas foram finalizadas na sprint atual             |
 | 27/11/2025–03/12/2025 | #35 - (1) Reserva de assentos          | Concluída                                                            | Todas as tarefas foram finalizadas na sprint atual             |
+| 27/11/2025–03/12/2025 | #37 - (3) Adiciona "action" para realizar login de um usuário          | Concluída                                                            | Todas as tarefas foram finalizadas na sprint atual             |
 
-**Total de story points:** 20
+**Total de story points:** 23
 <img width="1919" height="1028" alt="printe_sprint_2" src="https://github.com/user-attachments/assets/7c42f1d3-5de4-431d-bba5-7e3316ca313c" />
 
